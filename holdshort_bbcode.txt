@@ -23,5 +23,9 @@ Have you ever watched three 747s stack up on a single runway at the same time in
 [h1]Fallback & Failsafe Note[/h1]
 To keep simulation traffic moving reliably without permanent lockups, the mod includes failsafes that return aircraft to standard game AI or perform an unreserved forced landing if maximum go-around attempts are reached or if a hold/reservation times out. These failsafes protect overall air traffic flow, though forced landings or game AI handoffs can occasionally produce visual overlaps in busy scenes.
 
+[h1]✍️ Note from the Author[/h1]
+I originally built **Hold Short** to make a complex airport layout act more realistically instead of letting aircraft phase through one another or pile up on active runways. Over a few weeks of iterative testing and refinement across different scenarios—including regular vanilla airports, single DLC runways, and intersecting, Anarchy-assisted complex layouts—I tuned the reservation, crossing, and go-around logic until it felt solid enough to share. Hold Short pairs well with my **Heading Hold** mod too!
+**YOU MUST** use network anarchy mods to layout a complex design with intersections and to place the Hold Short marker on the taxiway. This mod does not enable network anarchy style features.
+
 [h1]💻 Source Code[/h1]
 View the source code on GitHub: [url=https://github.com/mistermcd/holdshort]github.com/mistermcd/holdshort[/url]
