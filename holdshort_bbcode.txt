@@ -2,10 +2,11 @@ Have you ever watched three 747s stack up on a single runway at the same time in
 
 [h1]✈️ What Hold Short Does[/h1]
 [list]
-[*] [b]Complex Layouts & Crossing Taxiways:[/b] Supports single runways, intersecting runways, and taxiways that cross active runways at Airports DLC layouts, as well as landing corridor checks at regular (vanilla) airports.
-[*] [b]No More Landing on Top of Each Other:[/b] Prevents landing aircraft from touching down onto an occupied runway or crossing path by reserving runways and directing conflicting aircraft to perform go-arounds instead.
+[*] [b]Support Complex Layouts:[/b] Supports single runways, intersecting runways, and taxiways that cross active runways at Airports DLC layouts, as well as landing corridor checks at regular (vanilla) airports.
+[*] [b]No More Landing or Taking off on Top of Each Other:[/b] Prevents landing or taking-off aircraft from using an occupied runway or crossing path by reserving runways and directing conflicting aircraft to **Hold Short** or perform a **Go-Around** instead.
 [*] [b]Toggleable Features & Tunable Parameters:[/b] Enable or disable hold-short detection, runway reservations, DLC go-arounds, or regular airport go-arounds independently, and adjust hold-short trigger distances, stop offsets (great for larger widebody aircraft), go-around climbout distance, pattern width (+/- 15% natural variance), left- or right-hand patterns, detection range, and maximum go-around attempts.
 [*] [b]Required Workshop Asset:[/b] Requires Steam Workshop hold-short marker asset [b]661138420[/b] placed along taxiways so the mod can map hold-short crossing points and protect active runways.
+[*] [b]Required Anarchy Mods:[/b] You will need a mod such as Network Anarchy to create complex Airport DLC layouts with intersection runways/taxiways and to place the Hold Short marker on taxiways that cross a runway.
 [/list]
 
 [h1]❓ How the Runway Reservation System Works[/h1]
