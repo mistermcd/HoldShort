@@ -44,9 +44,9 @@ These values are not exposed in the current UI. They are intended for careful XM
 | XML field | Default | Allowed range | Effect |
 |---|---:|---:|---|
 | `MaxTaxiSpeed` | `18.0` | `1–100` | Speed threshold used to distinguish taxiing/rollout behavior from faster aircraft movement. |
-| `StopAnchorSpeedThreshold` | `0.20` | `0.01–5` | Speed below which a held aircraft is anchored motionless. Lower values allow more creeping before anchoring. |
-| `SmoothDecelBase` | `1.8` | `0–20` | Base braking deceleration used while approaching a hold position. |
-| `SmoothDecelLinear` | `0.20` | `0–2` | Speed-proportional braking component. Higher values produce stronger braking at higher speeds. |
+| `StopAnchorSpeedThreshold` | `0.20` | `0.01–5` | Speed at which an aircraft that is already nearly stopped can be anchored immediately. Normal braking follows the calculated deceleration trajectory rather than waiting for repeated live-speed checks. |
+| `SmoothDecelBase` | `1.8` | `0–20` | Base component of the fixed braking trajectory captured when the hold begins. Higher values shorten the smooth stopping distance. |
+| `SmoothDecelLinear` | `0.20` | `0–2` | Speed-proportional component of the fixed braking trajectory. Higher values increase deceleration at higher initial speeds and shorten the stopping distance. |
 | `LandedGateStopSeconds` | `30.0` | `0–300` | Time a landed aircraft must remain stationary away from runway areas before its landing cycle can be reset. |
 
 ### Reservation and crossing timing
